@@ -62,6 +62,7 @@ I am also an active **General Member of the DIU Embedded System Research Lab**, 
 | 💼 **Experience** | Educator (Offline & Online) · DIU CPC · DIU Research Lab · Kishor Alo |
 | 🔬 **Research Interests** | AI/ML, NLP, Deep Learning, BCI, EdTech, IoT |
 | 🚀 **Projects** | 9 real projects with GitHub, report & live demo links |
+| 🏆 **Hackathons & Innovation Challenges** | 4 competition & rapid AI prototype builds |
 | 🛠️ **Skills** | 4 skill categories, 15+ technologies |
 | 💻 **Coding Profiles** | LeetCode · Codeforces · HackerRank · CodeChef |
 | 🏆 **Achievements** | 10 certificates & awards with Google Drive links |

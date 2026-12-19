@@ -6,6 +6,7 @@ import About from '../components/About';
 import Skills from '../components/Skills';
 import Research from '../components/Research';
 import Projects from '../components/Projects';
+import Hackathons from '../components/Hackathons';
 import Achievements from '../components/Achievements';
 import Interest from '../components/Interest';
 import CodingProfiles from '../components/CodingProfiles';
@@ -19,6 +20,7 @@ const Index = () => {
       <About />
       <Research />
       <Projects />
+      <Hackathons />
       <Skills />
       <CodingProfiles />
       <Achievements />
