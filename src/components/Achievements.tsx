@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Trophy, Award, Medal, Star, Target, Zap, ExternalLink } from 'lucide-react';
+import nzsCrest from '../../public/img/nzs_crest_2024.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -17,6 +18,7 @@ interface Achievement {
   category: Exclude<AchievementCategory, 'All'>;
   highlight?: string;
   icon?: React.ReactNode;
+  image?: string;
   link?: string;
   badgeLink?: string;
 }
@@ -179,6 +181,7 @@ const Achievements = () => {
       type: "award",
       category: "Scholarships & Honors",
       icon: <Award size={24} className="text-amber-600 dark:text-amber-400" />,
+      image: nzsCrest,
       link: "https://drive.google.com/file/d/1c4Qw9Fc5F2aEITHRDR2qCOS_ogl6m69n/view?usp=drivesdk"
     },
     {
@@ -257,41 +260,55 @@ const Achievements = () => {
               key={achievement.title}
               className="bg-slate-50 dark:bg-slate-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 dark:border-slate-700 hover:transform hover:-translate-y-2"
             >
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-white dark:bg-slate-700 rounded-lg flex items-center justify-center mr-4 shadow-md">
-                  {achievement.icon}
+              <div className={achievement.image ? 'flex flex-col sm:flex-row sm:items-start gap-5' : ''}>
+                <div className="flex-1">
+                  <div className="flex items-center mb-4">
+                    <div className="w-12 h-12 bg-white dark:bg-slate-700 rounded-lg flex items-center justify-center mr-4 shadow-md">
+                      {achievement.icon}
+                    </div>
+                    <div className="flex-1 flex flex-wrap items-center gap-2">
+                      <span className={`text-xs font-medium px-3 py-1 rounded-full ${getTypeColor(achievement.type)}`}>
+                        {achievement.type.charAt(0).toUpperCase() + achievement.type.slice(1)}
+                      </span>
+                      {achievement.highlight && (
+                        <span className="text-xs font-semibold px-3 py-1 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200">
+                          {achievement.highlight}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  <h3 className="text-xl font-bold text-slate-800 dark:text-white mb-2">
+                    {achievement.title}
+                  </h3>
+
+                  <div className="mb-3">
+                    <p className="text-sm font-medium text-blue-600 dark:text-blue-400">
+                      {achievement.organization}
+                    </p>
+                    <p className="text-sm text-slate-500 dark:text-slate-400">
+                      {achievement.year}
+                    </p>
+                  </div>
+
+                  <div className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed text-justify">
+                    {achievement.description.split('\n').map((paragraph, idx) => (
+                      <p key={idx} className={idx > 0 ? 'mt-3' : ''}>
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
                 </div>
-                <div className="flex-1 flex flex-wrap items-center gap-2">
-                  <span className={`text-xs font-medium px-3 py-1 rounded-full ${getTypeColor(achievement.type)}`}>
-                    {achievement.type.charAt(0).toUpperCase() + achievement.type.slice(1)}
-                  </span>
-                  {achievement.highlight && (
-                    <span className="text-xs font-semibold px-3 py-1 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200">
-                      {achievement.highlight}
-                    </span>
-                  )}
-                </div>
-              </div>
 
-              <h3 className="text-xl font-bold text-slate-800 dark:text-white mb-2">
-                {achievement.title}
-              </h3>
-
-              <div className="mb-3">
-                <p className="text-sm font-medium text-blue-600 dark:text-blue-400">
-                  {achievement.organization}
-                </p>
-                <p className="text-sm text-slate-500 dark:text-slate-400">
-                  {achievement.year}
-                </p>
-              </div>
-
-              <div className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed text-justify">
-                {achievement.description.split('\n').map((paragraph, idx) => (
-                  <p key={idx} className={idx > 0 ? 'mt-3' : ''}>
-                    {paragraph}
-                  </p>
-                ))}
+                {achievement.image && (
+                  <div className="shrink-0 flex justify-center sm:justify-end">
+                    <img
+                      src={achievement.image}
+                      alt={achievement.title}
+                      className="w-36 h-40 object-contain bg-white rounded-xl p-1.5 shadow-md border border-slate-200 dark:border-slate-600"
+                    />
+                  </div>
+                )}
               </div>
 
               {(achievement.link || achievement.badgeLink) && (
