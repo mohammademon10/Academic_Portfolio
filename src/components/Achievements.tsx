@@ -105,6 +105,15 @@ const Achievements = () => {
       link: "https://drive.google.com/file/d/1O38QSSkjVxqzUZw2kHWFIRUAvIl6ArPB/view?usp=drivesdk"
     },
     {
+      title: "Vibe Coding Competition (6th Place) — AI Dev Fest 2026",
+      organization: "DIU Computer Programming Club (CPC) & Dept. of CSE, DIU",
+      year: "October 2026",
+      description: "Secured 6th place among 60+ universities (Score: 91.0/100) with the project \"Tender Document Package Builder\" in the Vibe Coding Competition at AI Dev Fest 2026, organized by DIU CPC under the Department of CSE, Daffodil International University on October 6, 2026. Credential ID: 232-15-818 (VCS/45).",
+      type: "competition",
+      icon: <Trophy size={24} className="text-cyan-600 dark:text-cyan-400" />,
+      link: "https://drive.google.com/file/d/1jQ9-P9k7BpvzALSaSlVLLIp4HVSgAoyJ/view?usp=drivesdk"
+    },
+    {
       title: "9th Bangladesh Physics Olympiad — Participant",
       organization: "Bangladesh Physics Olympiad Committee",
       year: "2019",
