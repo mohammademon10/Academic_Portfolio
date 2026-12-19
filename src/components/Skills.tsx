@@ -41,6 +41,16 @@ const Skills = () => {
         { name: "Problem Solving", level: 92 },
         { name: "Team Leadership", level: 98 },
       ]
+    },
+    {
+      title: "AI & Agentic Workflows",
+      skills: [
+        { name: "AI Agents & Coding Workflows", level: 90 },
+        { name: "Antigravity & Rapid Prototyping", level: 90 },
+        { name: "Google AI Studio & Gemini", level: 92 },
+        { name: "LLM Prompting & Spec Design", level: 92 },
+        { name: "AI Model & Data Pipelines", level: 82 },
+      ]
     }
   ];
 
@@ -55,9 +65,9 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 xl:grid-cols-4 gap-8">
+        <div className="flex flex-wrap justify-center gap-8">
           {skillCategories.map((category, categoryIndex) => (
-            <div key={categoryIndex} className="bg-white dark:bg-slate-900 rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+            <div key={categoryIndex} className="w-full md:w-[calc(50%-1rem)] xl:w-[calc(33.333%-1.334rem)] bg-white dark:bg-slate-900 rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <h3 className="text-2xl font-semibold text-slate-800 dark:text-white mb-6 text-center">
                 {category.title}
               </h3>
