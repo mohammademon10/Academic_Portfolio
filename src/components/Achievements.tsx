@@ -164,12 +164,12 @@ const Achievements = () => {
       title: "Scholarship for Academic Excellence",
       organization: "Daffodil International University",
       year: "Jan 2024 – Present",
-      description: "Awarded merit-based tuition fee waivers across multiple semesters for maintaining exceptional academic performance. Received a 45% waiver in Fall 2024 and continuous 25% waivers in subsequent semesters (including Spring 2026), consistently fulfilling the required academic criteria.",
+      description: "Awarded merit-based tuition fee waivers across multiple semesters for maintaining exceptional academic performance. Received a 45% waiver in Fall 2024, a 30% SGPA-based waiver (3.90–3.99) in Summer 2026, and continuous 25% result-based waivers across semesters including Spring 2026 and Fall 2026, consistently fulfilling the required academic criteria.",
       type: "scholarship",
       category: "Scholarships & Honors",
       highlight: "45% Waiver",
       icon: <Award size={24} className="text-red-600 dark:text-red-400" />,
-      link: "https://www.linkedin.com/in/md-emon-hossain-22774b1a6/details/honors/"
+      link: "https://drive.google.com/file/d/1ktjDXoSK68OQtz0Gf4pvUnrnXAqUanCy/view?usp=drivesdk"
     },
     {
       title: "Academic Excellence Award (Meritorious Student Reception)",
