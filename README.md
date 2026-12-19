@@ -9,6 +9,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-md--emon--hossain-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-emon-hossain-22774b1a6/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-emonemran677-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/emonemran677)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=google-scholar)](https://scholar.google.com/citations?hl=en&user=B3CjR0sAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--9537--5863-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-9537-5863)
+[![Kaggle](https://img.shields.io/badge/Kaggle-emon818-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/emon818)
 [![YouTube](https://img.shields.io/badge/YouTube-Mohammad_Emon-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@md.emon.hossain.official)
 [![Email](https://img.shields.io/badge/Email-emonemran677@gmail.com-EA4335?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=emonemran677@gmail.com)
 
@@ -64,7 +66,7 @@ I am also an active **General Member of the DIU Embedded System Research Lab**, 
 | 🚀 **Projects** | 9 real projects with GitHub, report & live demo links |
 | 🏆 **Hackathons & Innovation Challenges** | 4 competition & rapid AI prototype builds |
 | 🛠️ **Skills** | 4 skill categories, 15+ technologies |
-| 💻 **Coding Profiles** | LeetCode · Codeforces · HackerRank · CodeChef |
+| 💻 **Coding Profiles** | LeetCode · Codeforces · HackerRank · CodeChef · Beecrowd · Vjudge · Kaggle |
 | 🏆 **Achievements** | 16 certificates & awards with Google Drive links |
 | 🎯 **Interests** | Research interests & personal hobbies |
 | 📫 **Contact** | Email, phone, location, social links |

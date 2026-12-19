@@ -78,6 +78,24 @@ const Research = () => {
           <p className="text-lg text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
             Exploring cutting-edge domains in Artificial Intelligence, Machine Learning, and emerging technologies to solve real-world problems.
           </p>
+          <div className="flex flex-wrap justify-center gap-4 mt-6">
+            <a
+              href="https://scholar.google.com/citations?hl=en&user=B3CjR0sAAAAJ"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-medium text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-200 shadow-sm"
+            >
+              <span>Google Scholar</span>
+            </a>
+            <a
+              href="https://orcid.org/0009-0008-9537-5863"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-medium text-slate-700 dark:text-slate-200 hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors duration-200 shadow-sm"
+            >
+              <span>ORCID: 0009-0008-9537-5863</span>
+            </a>
+          </div>
         </div>
 
         {/* Filter Buttons */}

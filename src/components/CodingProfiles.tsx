@@ -97,6 +97,21 @@ const CodingProfiles = () => {
       badgeColor: "bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200",
       dotColor: "bg-slate-500",
       logo: <img src="https://vjudge.net/favicon.ico" alt="Vjudge" className="w-8 h-8 object-contain rounded-md" />
+    },
+    {
+      name: "Kaggle",
+      tagline: "Data Science & ML Notebooks",
+      description: "Sharing machine learning notebooks, exploring datasets, and applying Python and AI/ML pipelines on Kaggle.",
+      url: "https://www.kaggle.com/emon818",
+      username: "emon818",
+      color: "hover:border-sky-400 dark:hover:border-sky-500",
+      badgeColor: "bg-sky-100 text-sky-800 dark:bg-sky-900 dark:text-sky-200",
+      dotColor: "bg-sky-500",
+      logo: (
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" className="text-sky-500">
+          <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358" />
+        </svg>
+      )
     }
   ];
 
