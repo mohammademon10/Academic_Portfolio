@@ -13,9 +13,18 @@ const Interest = () => {
   const researchInterests: InterestItem[] = [
     {
       title: "Artificial Intelligence & Machine Learning",
-      description: "Exploring deep learning algorithms, neural networks, and their applications in solving real-world problems — from healthcare prediction to intelligent tutoring systems.",
+      description: "Exploring deep learning algorithms, neural networks, generative AI, and natural language processing — building and researching AI models for real-world impact.",
       icon: <Brain size={24} className="text-blue-600 dark:text-blue-400" />,
-      tags: ["Deep Learning", "Neural Networks", "Computer Vision", "NLP"]
+      tags: [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Neural Networks",
+        "Natural Language Processing",
+        "Generative AI",
+        "AI Model Development",
+        "Artificial Intelligence Research"
+      ]
     },
     {
       title: "Brain-Computer Interface (BCI)",
