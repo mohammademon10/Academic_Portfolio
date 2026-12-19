@@ -114,6 +114,15 @@ const Achievements = () => {
       link: "https://drive.google.com/file/d/1jQ9-P9k7BpvzALSaSlVLLIp4HVSgAoyJ/view?usp=drivesdk"
     },
     {
+      title: "Datathon Contest (53rd Place) — AI Dev Fest 2026",
+      organization: "DIU Computer Programming Club (CPC) & Dept. of CSE, DIU",
+      year: "October 2026",
+      description: "Achieved 53rd position with a score of 0.5641 among 300+ participants from over 60 universities across Bangladesh in the Datathon Contest at AI Dev Fest 2026, organized by DIU CPC under the Department of CSE, Daffodil International University on October 6, 2026. Credential ID: 232-15-818.",
+      type: "competition",
+      icon: <Medal size={24} className="text-violet-600 dark:text-violet-400" />,
+      link: "https://drive.google.com/file/d/1QOyy6cG-jo5QyIT3YW4iBqY1Sbu6CoKL/view?usp=drivesdk"
+    },
+    {
       title: "9th Bangladesh Physics Olympiad — Participant",
       organization: "Bangladesh Physics Olympiad Committee",
       year: "2019",

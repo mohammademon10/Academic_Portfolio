@@ -65,7 +65,7 @@ I am also an active **General Member of the DIU Embedded System Research Lab**, 
 | 🏆 **Hackathons & Innovation Challenges** | 4 competition & rapid AI prototype builds |
 | 🛠️ **Skills** | 4 skill categories, 15+ technologies |
 | 💻 **Coding Profiles** | LeetCode · Codeforces · HackerRank · CodeChef |
-| 🏆 **Achievements** | 13 certificates & awards with Google Drive links |
+| 🏆 **Achievements** | 14 certificates & awards with Google Drive links |
 | 🎯 **Interests** | Research interests & personal hobbies |
 | 📫 **Contact** | Email, phone, location, social links |
 
