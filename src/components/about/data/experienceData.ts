@@ -1,6 +1,7 @@
 import { ExperienceData } from '../types/experienceTypes';
 import diu from '../../../../public/img/diu.png';
 import ruetCseFestBanner from '../../../../public/img/ruet_cse_fest_2k27.jpg';
+import imunBanner from '../../../../public/img/imun_internship_2026.jpg';
 
 export const experienceData: Record<string, ExperienceData> = {
   educator: {
@@ -125,6 +126,7 @@ export const experienceData: Record<string, ExperienceData> = {
     description: "Selected for the International Model United Nations (IMUN) Campus Ambassador & Social Media Marketing Internship – Batch OQ. Supporting global conference outreach and digital marketing campaigns.",
     theme: "bg-gradient-to-br from-teal-50 to-emerald-50 dark:from-teal-900/20 dark:to-emerald-900/20 border-teal-200 dark:border-teal-700",
     iconTheme: "bg-teal-100 dark:bg-teal-900 text-teal-600 dark:text-teal-400",
+    bannerImage: imunBanner,
     Conducted_Courses: [
       "Social Media Marketing",
       "Campus Ambassadorship",
