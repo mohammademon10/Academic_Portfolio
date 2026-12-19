@@ -1,5 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Trophy, Award, Medal, Star, Target, Zap, ExternalLink } from 'lucide-react';
+
+type AchievementCategory =
+  | 'All'
+  | 'Scholarships & Honors'
+  | 'AI & Hackathons'
+  | 'Programming & Olympiads'
+  | 'Certifications';
 
 interface Achievement {
   title: string;
@@ -7,102 +14,35 @@ interface Achievement {
   year: string;
   description: string;
   type: 'award' | 'recognition' | 'certification' | 'competition' | 'scholarship' | 'publication';
+  category: Exclude<AchievementCategory, 'All'>;
+  highlight?: string;
   icon?: React.ReactNode;
   link?: string;
   badgeLink?: string;
 }
 
 const Achievements = () => {
+  const [activeCategory, setActiveCategory] = useState<AchievementCategory>('All');
+
+  const categories: AchievementCategory[] = [
+    'All',
+    'Scholarships & Honors',
+    'AI & Hackathons',
+    'Programming & Olympiads',
+    'Certifications'
+  ];
+
+  // Ordered newest to oldest (2026 down to 2017)
   const achievements: Achievement[] = [
     {
-      title: "Scholarship for Academic Excellence",
-      organization: "Daffodil International University",
-      year: "Jan 2024 – Present",
-      description: "Awarded merit-based tuition fee waivers across multiple semesters for maintaining exceptional academic performance. Received a 45% waiver in Fall 2024 and continuous 25% waivers in subsequent semesters (including Spring 2026), consistently fulfilling the required academic criteria.",
-      type: "scholarship",
-      icon: <Award size={24} className="text-red-600 dark:text-red-400" />,
-      link: "https://www.linkedin.com/in/md-emon-hossain-22774b1a6/details/honors/"
-    },
-    {
-      title: "Unlock the Algorithm — Programming Contest",
-      organization: "DIU Computer Programming Club (CPC) & ACM",
-      year: "Spring 2025",
-      description: "Achieved Rank 61 out of 1000+ participants in the competitive programming contest organized by DIU CPC and ACM. Demonstrated strong algorithmic problem-solving skills under time constraints.",
-      type: "competition",
-      icon: <Trophy size={24} className="text-yellow-600 dark:text-yellow-400" />,
-      link: "https://drive.google.com/open?id=14j3OM8y239AVj1byUdhffy1XVBbxmRTD"
-    },
-    {
-      title: "Take-Off Programming Contest",
-      organization: "DIU Computer Programming Club (CPC) & ACM",
-      year: "Spring 2024",
-      description: "Achieved Rank 45 in the Take-Off Programming Contest — a competitive programming event organized by DIU CPC and ACM, testing data structures, algorithms, and logical reasoning.",
-      type: "competition",
-      icon: <Medal size={24} className="text-purple-600 dark:text-purple-400" />,
-      link: "https://drive.google.com/open?id=1Oex-lWXeYcz9tcyIVEautBBapkgqW8oO"
-    },
-    {
-      title: "Googling Contest",
-      organization: "DIU Computer Programming Club (CPC)",
-      year: "Spring 2024",
-      description: "Achieved Rank 47 in the Googling Contest, a research and information retrieval competition organized by DIU CPC that tests participants' ability to efficiently find and apply information.",
-      type: "competition",
-      icon: <Star size={24} className="text-blue-600 dark:text-blue-400" />,
-      link: "https://drive.google.com/open?id=1h1hUhZWxy_irYnlpBc9KopULRj4zPp2W"
-    },
-    {
-      title: "Prompt Battle — Prompt Engineering Contest",
-      organization: "DIU Computer Programming Club (CPC)",
-      year: "Summer 2025",
-      description: "Participated in the Prompt Battle, a creative AI prompt engineering competition organized by DIU CPC focusing on effective interaction with large language models and generative AI systems.",
-      type: "competition",
-      icon: <Zap size={24} className="text-indigo-600 dark:text-indigo-400" />,
-      link: "https://drive.google.com/open?id=13EpKRkmyQHB0KMDpxlb3ASWJ-4ddi8q0"
-    },
-    {
-      title: "DIU Science Olympiad — Finalist",
-      organization: "Daffodil International University, Faculty of Science & IT",
-      year: "Fall 2024",
-      description: "Achieved Finalist position in the DIU Science Olympiad, organized by the Faculty of Science & Information Technology on Nov 28, 2024 — competing against students across all science disciplines.",
+      title: "Galactic Problem Solver — NASA Space Apps Challenge 2026",
+      organization: "NASA International Space Apps Challenge",
+      year: "November 2026",
+      description: "Awarded the Galactic Problem Solver certificate for outstanding participation and efforts in solving challenges in the 2026 NASA International Space Apps Challenge.",
       type: "recognition",
-      icon: <Award size={24} className="text-green-600 dark:text-green-400" />,
-      link: "https://drive.google.com/open?id=198RZJiqiZsApZf1emcXCzkdMij4WXnv1"
-    },
-    {
-      title: "1st S.N. Bose National Science Festival",
-      organization: "Biggan Adda",
-      year: "May 2025",
-      description: "Participated in the Science Olympiad Competition at the 1st S.N. Bose National Science Festival held on May 24–25, 2025 — a national-level science competition organized by Biggan Adda.",
-      type: "recognition",
-      icon: <Target size={24} className="text-orange-600 dark:text-orange-400" />,
-      link: "https://drive.google.com/open?id=1D_Kpw15d2ULIty25BAXKI3fLLLqHxXT1"
-    },
-    {
-      title: "AI for Innovation — Career Seminar",
-      organization: "DIU Career Development Center (CDC)",
-      year: "March 2025",
-      description: "Attended 'Empowering Future Leaders: AI for Innovation', a career development seminar on harnessing AI for professional success, organized by the DIU Career Development Center on Mar 23, 2025.",
-      type: "certification",
-      icon: <Award size={24} className="text-teal-600 dark:text-teal-400" />,
-      link: "https://drive.google.com/open?id=1Afdri4GD8MV9T_gpMVD25mkemuQn_IqB"
-    },
-    {
-      title: "Stock Market Analysis Training",
-      organization: "HEAT Project 13375 & Daffodil International University",
-      year: "March 2026",
-      description: "Successfully completed certified training in Fundamental & Technical Analysis of the Stock Market, organized by the HEAT Project 13375 and Daffodil International University on Mar 07, 2026.",
-      type: "certification",
-      icon: <Zap size={24} className="text-pink-600 dark:text-pink-400" />,
-      link: "https://drive.google.com/open?id=1SAvlKKd2pRSpBg66dBfXrJ_S-3-p1qLv"
-    },
-    {
-      title: "Sustainable Project Competition 2026",
-      organization: "Daffodil International University (DIU GEC & Sustainability Wing)",
-      year: "October 2026",
-      description: "Awarded Certificate of Participation for successfully participating in Sustainable Project Competition 2026 held on 14 October 2026 at Daffodil International University (organized by DIU GEC & Sustainability Wing). Credential ID: 232-15-818.",
-      type: "competition",
-      icon: <Award size={24} className="text-emerald-600 dark:text-emerald-400" />,
-      link: "https://drive.google.com/file/d/1O38QSSkjVxqzUZw2kHWFIRUAvIl6ArPB/view?usp=drivesdk"
+      category: "AI & Hackathons",
+      icon: <Star size={24} className="text-sky-600 dark:text-sky-400" />,
+      link: "https://drive.google.com/file/d/19cV7svmRVWpCDIkSPHSF_Bvst5PYe1BB/view?usp=drivesdk"
     },
     {
       title: "Vibe Coding Competition (6th Place) — AI Dev Fest 2026",
@@ -110,6 +50,8 @@ const Achievements = () => {
       year: "October 2026",
       description: "Secured 6th place among 60+ universities (Score: 91.0/100) with the project \"Tender Document Package Builder\" in the Vibe Coding Competition at AI Dev Fest 2026, organized by DIU CPC under the Department of CSE, Daffodil International University on October 6, 2026. Credential ID: 232-15-818 (VCS/45).",
       type: "competition",
+      category: "AI & Hackathons",
+      highlight: "6th Place",
       icon: <Trophy size={24} className="text-cyan-600 dark:text-cyan-400" />,
       link: "https://drive.google.com/file/d/1jQ9-P9k7BpvzALSaSlVLLIp4HVSgAoyJ/view?usp=drivesdk"
     },
@@ -119,17 +61,115 @@ const Achievements = () => {
       year: "October 2026",
       description: "Achieved 53rd position with a score of 0.5641 among 300+ participants from over 60 universities across Bangladesh in the Datathon Contest at AI Dev Fest 2026, organized by DIU CPC under the Department of CSE, Daffodil International University on October 6, 2026. Credential ID: 232-15-818.",
       type: "competition",
+      category: "AI & Hackathons",
+      highlight: "53rd Place",
       icon: <Medal size={24} className="text-violet-600 dark:text-violet-400" />,
       link: "https://drive.google.com/file/d/1QOyy6cG-jo5QyIT3YW4iBqY1Sbu6CoKL/view?usp=drivesdk"
     },
     {
-      title: "Galactic Problem Solver — NASA Space Apps Challenge 2026",
-      organization: "NASA International Space Apps Challenge",
-      year: "November 2026",
-      description: "Awarded the Galactic Problem Solver certificate for outstanding participation and efforts in solving challenges in the 2026 NASA International Space Apps Challenge.",
+      title: "Sustainable Project Competition 2026",
+      organization: "Daffodil International University (DIU GEC & Sustainability Wing)",
+      year: "October 2026",
+      description: "Awarded Certificate of Participation for successfully participating in Sustainable Project Competition 2026 held on 14 October 2026 at Daffodil International University (organized by DIU GEC & Sustainability Wing). Credential ID: 232-15-818.",
+      type: "competition",
+      category: "AI & Hackathons",
+      icon: <Award size={24} className="text-emerald-600 dark:text-emerald-400" />,
+      link: "https://drive.google.com/file/d/1O38QSSkjVxqzUZw2kHWFIRUAvIl6ArPB/view?usp=drivesdk"
+    },
+    {
+      title: "Stock Market Analysis Training",
+      organization: "HEAT Project 13375 & Daffodil International University",
+      year: "March 2026",
+      description: "Successfully completed certified training in Fundamental & Technical Analysis of the Stock Market, organized by the HEAT Project 13375 and Daffodil International University on Mar 07, 2026.",
+      type: "certification",
+      category: "Certifications",
+      icon: <Zap size={24} className="text-pink-600 dark:text-pink-400" />,
+      link: "https://drive.google.com/open?id=1SAvlKKd2pRSpBg66dBfXrJ_S-3-p1qLv"
+    },
+    {
+      title: "Prompt Battle — Prompt Engineering Contest",
+      organization: "DIU Computer Programming Club (CPC)",
+      year: "Summer 2025",
+      description: "Participated in the Prompt Battle, a creative AI prompt engineering competition organized by DIU CPC focusing on effective interaction with large language models and generative AI systems.",
+      type: "competition",
+      category: "AI & Hackathons",
+      icon: <Zap size={24} className="text-indigo-600 dark:text-indigo-400" />,
+      link: "https://drive.google.com/open?id=13EpKRkmyQHB0KMDpxlb3ASWJ-4ddi8q0"
+    },
+    {
+      title: "1st S.N. Bose National Science Festival",
+      organization: "Biggan Adda",
+      year: "May 2025",
+      description: "Participated in the Science Olympiad Competition at the 1st S.N. Bose National Science Festival held on May 24–25, 2025 — a national-level science competition organized by Biggan Adda.",
       type: "recognition",
-      icon: <Star size={24} className="text-sky-600 dark:text-sky-400" />,
-      link: "https://drive.google.com/file/d/19cV7svmRVWpCDIkSPHSF_Bvst5PYe1BB/view?usp=drivesdk"
+      category: "Programming & Olympiads",
+      icon: <Target size={24} className="text-orange-600 dark:text-orange-400" />,
+      link: "https://drive.google.com/open?id=1D_Kpw15d2ULIty25BAXKI3fLLLqHxXT1"
+    },
+    {
+      title: "Unlock the Algorithm — Programming Contest",
+      organization: "DIU Computer Programming Club (CPC) & ACM",
+      year: "Spring 2025",
+      description: "Achieved Rank 61 out of 1000+ participants in the competitive programming contest organized by DIU CPC and ACM. Demonstrated strong algorithmic problem-solving skills under time constraints.",
+      type: "competition",
+      category: "Programming & Olympiads",
+      highlight: "Rank 61",
+      icon: <Trophy size={24} className="text-yellow-600 dark:text-yellow-400" />,
+      link: "https://drive.google.com/open?id=14j3OM8y239AVj1byUdhffy1XVBbxmRTD"
+    },
+    {
+      title: "AI for Innovation — Career Seminar",
+      organization: "DIU Career Development Center (CDC)",
+      year: "March 2025",
+      description: "Attended 'Empowering Future Leaders: AI for Innovation', a career development seminar on harnessing AI for professional success, organized by the DIU Career Development Center on Mar 23, 2025.",
+      type: "certification",
+      category: "Certifications",
+      icon: <Award size={24} className="text-teal-600 dark:text-teal-400" />,
+      link: "https://drive.google.com/open?id=1Afdri4GD8MV9T_gpMVD25mkemuQn_IqB"
+    },
+    {
+      title: "DIU Science Olympiad — Finalist",
+      organization: "Daffodil International University, Faculty of Science & IT",
+      year: "Fall 2024",
+      description: "Achieved Finalist position in the DIU Science Olympiad, organized by the Faculty of Science & Information Technology on Nov 28, 2024 — competing against students across all science disciplines.",
+      type: "recognition",
+      category: "Programming & Olympiads",
+      highlight: "Finalist",
+      icon: <Award size={24} className="text-green-600 dark:text-green-400" />,
+      link: "https://drive.google.com/open?id=198RZJiqiZsApZf1emcXCzkdMij4WXnv1"
+    },
+    {
+      title: "Take-Off Programming Contest",
+      organization: "DIU Computer Programming Club (CPC) & ACM",
+      year: "Spring 2024",
+      description: "Achieved Rank 45 in the Take-Off Programming Contest — a competitive programming event organized by DIU CPC and ACM, testing data structures, algorithms, and logical reasoning.",
+      type: "competition",
+      category: "Programming & Olympiads",
+      highlight: "Rank 45",
+      icon: <Medal size={24} className="text-purple-600 dark:text-purple-400" />,
+      link: "https://drive.google.com/open?id=1Oex-lWXeYcz9tcyIVEautBBapkgqW8oO"
+    },
+    {
+      title: "Googling Contest",
+      organization: "DIU Computer Programming Club (CPC)",
+      year: "Spring 2024",
+      description: "Achieved Rank 47 in the Googling Contest, a research and information retrieval competition organized by DIU CPC that tests participants' ability to efficiently find and apply information.",
+      type: "competition",
+      category: "Programming & Olympiads",
+      highlight: "Rank 47",
+      icon: <Star size={24} className="text-blue-600 dark:text-blue-400" />,
+      link: "https://drive.google.com/open?id=1h1hUhZWxy_irYnlpBc9KopULRj4zPp2W"
+    },
+    {
+      title: "Scholarship for Academic Excellence",
+      organization: "Daffodil International University",
+      year: "Jan 2024 – Present",
+      description: "Awarded merit-based tuition fee waivers across multiple semesters for maintaining exceptional academic performance. Received a 45% waiver in Fall 2024 and continuous 25% waivers in subsequent semesters (including Spring 2026), consistently fulfilling the required academic criteria.",
+      type: "scholarship",
+      category: "Scholarships & Honors",
+      highlight: "45% Waiver",
+      icon: <Award size={24} className="text-red-600 dark:text-red-400" />,
+      link: "https://www.linkedin.com/in/md-emon-hossain-22774b1a6/details/honors/"
     },
     {
       title: "Academic Excellence Award (Meritorious Student Reception)",
@@ -137,6 +177,7 @@ const Achievements = () => {
       year: "January 2024",
       description: "Awarded the Certificate of Appreciation and Crest of Honor by the Noakhali Zilla School Ex-Students Forum in recognition of achieving outstanding academic results (GPA 5.00) in the Secondary School Certificate (SSC) Examination 2020.",
       type: "award",
+      category: "Scholarships & Honors",
       icon: <Award size={24} className="text-amber-600 dark:text-amber-400" />,
       link: "https://drive.google.com/file/d/1c4Qw9Fc5F2aEITHRDR2qCOS_ogl6m69n/view?usp=drivesdk"
     },
@@ -146,6 +187,7 @@ const Achievements = () => {
       year: "2019",
       description: "Participated in the B category at the Regional Round of the 9th Dutch-Bangla Bank-Prothom Alo Bangladesh Physics Olympiad 2019, representing Noakhali Zilla School.",
       type: "competition",
+      category: "Programming & Olympiads",
       icon: <Trophy size={24} className="text-amber-600 dark:text-amber-400" />,
       link: "https://drive.google.com/open?id=1yCMWfTt4YO2d38gVfsUUUdsTxFbZv-Wi"
     },
@@ -155,10 +197,16 @@ const Achievements = () => {
       year: "2017",
       description: "Participated in the National High School Programming Contest at Noakhali Science and Technology University on Mar 19, 2017 — an early milestone reflecting a long-standing passion for computing and technology.",
       type: "competition",
+      category: "Programming & Olympiads",
       icon: <Medal size={24} className="text-slate-600 dark:text-slate-400" />,
       link: "https://drive.google.com/open?id=1LiDutIHygunOjOcMBRA2rT4ekDkgbxGO"
     }
   ];
+
+  const filteredAchievements =
+    activeCategory === 'All'
+      ? achievements
+      : achievements.filter((item) => item.category === activeCategory);
 
   const getTypeColor = (type: string) => {
     const colors = {
@@ -175,7 +223,7 @@ const Achievements = () => {
   return (
     <section id="achievements" className="py-20 bg-white dark:bg-slate-900">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold text-slate-800 dark:text-white mb-6">Achievements</h2>
           <div className="w-24 h-1 bg-blue-600 dark:bg-blue-400 mx-auto mb-8"></div>
           <p className="text-lg text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
@@ -183,20 +231,45 @@ const Achievements = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
-          {achievements.map((achievement, index) => (
+        {/* Category Filter Tabs */}
+        <div className="flex flex-wrap justify-center gap-3 mb-12">
+          {categories.map((category) => (
+            <button
+              key={category}
+              onClick={() => setActiveCategory(category)}
+              className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 cursor-pointer ${
+                activeCategory === category
+                  ? 'bg-blue-600 text-white shadow-lg'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-blue-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700'
+              }`}
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+
+        <div
+          key={activeCategory}
+          className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 animate-fade-in"
+        >
+          {filteredAchievements.map((achievement, index) => (
             <div
-              key={index}
+              key={achievement.title}
               className="bg-slate-50 dark:bg-slate-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-200 dark:border-slate-700 hover:transform hover:-translate-y-2"
             >
               <div className="flex items-center mb-4">
                 <div className="w-12 h-12 bg-white dark:bg-slate-700 rounded-lg flex items-center justify-center mr-4 shadow-md">
                   {achievement.icon}
                 </div>
-                <div className="flex-1">
+                <div className="flex-1 flex flex-wrap items-center gap-2">
                   <span className={`text-xs font-medium px-3 py-1 rounded-full ${getTypeColor(achievement.type)}`}>
                     {achievement.type.charAt(0).toUpperCase() + achievement.type.slice(1)}
                   </span>
+                  {achievement.highlight && (
+                    <span className="text-xs font-semibold px-3 py-1 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-200">
+                      {achievement.highlight}
+                    </span>
+                  )}
                 </div>
               </div>
 
