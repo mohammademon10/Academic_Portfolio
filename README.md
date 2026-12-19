@@ -49,6 +49,7 @@ I am also an active **General Member of the DIU Embedded System Research Lab**, 
 | **Student Database System** — C + Web admin panel with linked list & glassmorphism UI | C, HTML/CSS/JS | [GitHub](https://github.com/mohammademon10/Data-Structure-CSE124-PROJECT) · [Live Demo](https://mohammademon10.github.io/Data-Structure-CSE124-PROJECT/) |
 | **Medical Insurance Price Prediction** — End-to-end ML app with Gradio UI on Hugging Face | Python, XGBoost, Gradio | [GitHub](https://github.com/mohammademon10/Medical-insurance-price-prediction) · [Live Demo](https://huggingface.co/spaces/EmonHossain/Medical-insurance-price-prediction) |
 | **LexiTAC — Compiler Design** — Flex + Bison compiler front-end with interactive web simulator | C, Flex, Bison, HTML/JS | [GitHub](https://github.com/mohammademon10/Compiler_Design_Project_LexiTAC) · [Live Demo](https://mohammademon10.github.io/Compiler_Design_Project_LexiTAC/) |
+| **CrossGuard — OS Security** — Runtime intrusion detection & cross-validated auto-response framework | Bash, nftables, auditd, PowerShell, Python | [GitHub](https://github.com/mohammademon10/CSE324-CrossGuard-OS-Security) · [Live Demo](https://cse324-crossguard.netlify.app/) |
 
 ---
 
@@ -60,7 +61,7 @@ I am also an active **General Member of the DIU Embedded System Research Lab**, 
 | 👤 **About** | Background, highlights, education history |
 | 💼 **Experience** | Educator (Offline & Online) · DIU CPC · DIU Research Lab · Kishor Alo |
 | 🔬 **Research Interests** | AI/ML, NLP, Deep Learning, BCI, EdTech, IoT |
-| 🚀 **Projects** | 8 real projects with GitHub, report & live demo links |
+| 🚀 **Projects** | 9 real projects with GitHub, report & live demo links |
 | 🛠️ **Skills** | 4 skill categories, 15+ technologies |
 | 💻 **Coding Profiles** | LeetCode · Codeforces · HackerRank · CodeChef |
 | 🏆 **Achievements** | 10 certificates & awards with Google Drive links |

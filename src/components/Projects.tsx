@@ -39,6 +39,13 @@ const Projects = () => {
       demo: "https://mohammademon10.github.io/Compiler_Design_Project_LexiTAC/"
     },
     {
+      title: "CrossGuard — OS Security & Intrusion Detection",
+      description: "A lightweight, Bash-based runtime intrusion detection and automated response framework for Linux built for CSE324 OS Security. Features exponential-decay threat scoring across SSH, nftables port-scan logs, and a Windows PowerShell Event ID 4625 agent, with automated nftables timed bans, auditd + /proc cross-validation for tamper detection, an interactive web console, and experimental benchmarks against fail2ban, BFD, and CrowdSec.",
+      technologies: ["Bash", "Linux (auditd & /proc)", "nftables", "PowerShell", "Python", "HTML/CSS/JS"],
+      link: "https://github.com/mohammademon10/CSE324-CrossGuard-OS-Security",
+      demo: "https://cse324-crossguard.netlify.app/"
+    },
+    {
       title: "Water Level Indicator",
       description: "Course: CSE-122: Electrical Circuit Lab | Semester: Fall 2024. A real-time water level monitoring system built without microcontrollers, using NPN transistors as electronic switches. Detects water levels through conductivity and provides LED indicators (Green/Yellow/Red) plus an audible buzzer alert at critical overflow levels. Designed as a low-cost solution for household water tanks to prevent wastage and automate monitoring.",
       technologies: ["BC547 NPN Transistors", "LEDs & Buzzer", "Resistive Probes", "9V Battery"],
