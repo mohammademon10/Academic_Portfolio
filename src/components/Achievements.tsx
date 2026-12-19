@@ -96,6 +96,15 @@ const Achievements = () => {
       link: "https://drive.google.com/open?id=1SAvlKKd2pRSpBg66dBfXrJ_S-3-p1qLv"
     },
     {
+      title: "Sustainable Project Competition 2026",
+      organization: "Daffodil International University (DIU GEC & Sustainability Wing)",
+      year: "October 2026",
+      description: "Awarded Certificate of Participation for successfully participating in Sustainable Project Competition 2026 held on 14 October 2026 at Daffodil International University (organized by DIU GEC & Sustainability Wing). Credential ID: 232-15-818.",
+      type: "competition",
+      icon: <Award size={24} className="text-emerald-600 dark:text-emerald-400" />,
+      link: "https://drive.google.com/file/d/1O38QSSkjVxqzUZw2kHWFIRUAvIl6ArPB/view?usp=drivesdk"
+    },
+    {
       title: "9th Bangladesh Physics Olympiad — Participant",
       organization: "Bangladesh Physics Olympiad Committee",
       year: "2019",
