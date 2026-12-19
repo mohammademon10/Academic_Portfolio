@@ -123,6 +123,15 @@ const Achievements = () => {
       link: "https://drive.google.com/file/d/1QOyy6cG-jo5QyIT3YW4iBqY1Sbu6CoKL/view?usp=drivesdk"
     },
     {
+      title: "Galactic Problem Solver — NASA Space Apps Challenge 2026",
+      organization: "NASA International Space Apps Challenge",
+      year: "November 2026",
+      description: "Awarded the Galactic Problem Solver certificate for outstanding participation and efforts in solving challenges in the 2026 NASA International Space Apps Challenge.",
+      type: "recognition",
+      icon: <Star size={24} className="text-sky-600 dark:text-sky-400" />,
+      link: "https://drive.google.com/file/d/19cV7svmRVWpCDIkSPHSF_Bvst5PYe1BB/view?usp=drivesdk"
+    },
+    {
       title: "9th Bangladesh Physics Olympiad — Participant",
       organization: "Bangladesh Physics Olympiad Committee",
       year: "2019",
