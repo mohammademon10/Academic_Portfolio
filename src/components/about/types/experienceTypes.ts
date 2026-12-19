@@ -9,6 +9,7 @@ export interface ExperienceData {
   Conducted_Courses: string[];
   responsibilities: string[];
   logo?: string;
+  bannerImage?: string;
   profileUrl?: string;
   contentsCovered?: string[];
   socialLinks?: {

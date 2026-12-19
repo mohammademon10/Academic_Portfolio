@@ -11,52 +11,66 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ data, experienceKey }) 
   return (
     <div className={`p-8 ${data.theme} border rounded-2xl hover:shadow-xl transition-all duration-300`}>
       <div className="mb-6">
-        <div className="flex items-center mb-4">
-          {data.logo && (
-            <div className="w-16 h-16 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mr-4 border border-gray-200 dark:border-gray-700">
-              <img 
-                src={data.logo} 
-                alt={`${data.organization} logo`}
-                className="w-12 h-12 object-contain rounded-md"
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.style.display = 'none';
-                  const fallback = target.nextElementSibling as HTMLElement;
-                  if (fallback) fallback.style.display = 'flex';
-                }}
-              />
-              <Building2 
-                size={24} 
-                className="text-gray-400 dark:text-gray-500 hidden" 
-                style={{ display: 'none' }}
-              />
+        <div className={data.bannerImage ? 'flex flex-col md:flex-row md:items-start gap-6' : ''}>
+          <div className="flex-1">
+            <div className="flex items-center mb-4">
+              {data.logo && (
+                <div className="w-16 h-16 bg-white dark:bg-slate-800 rounded-lg shadow-md flex items-center justify-center mr-4 border border-gray-200 dark:border-gray-700">
+                  <img 
+                    src={data.logo} 
+                    alt={`${data.organization} logo`}
+                    className="w-12 h-12 object-contain rounded-md"
+                    onError={(e) => {
+                      const target = e.target as HTMLImageElement;
+                      target.style.display = 'none';
+                      const fallback = target.nextElementSibling as HTMLElement;
+                      if (fallback) fallback.style.display = 'flex';
+                    }}
+                  />
+                  <Building2 
+                    size={24} 
+                    className="text-gray-400 dark:text-gray-500 hidden" 
+                    style={{ display: 'none' }}
+                  />
+                </div>
+              )}          <div className="flex-1">
+                <h4 className="text-2xl font-bold text-slate-800 dark:text-white">{data.position}</h4>
+                <p className="text-slate-600 dark:text-slate-300 font-medium">{data.department}</p>
+                <div className="flex items-center justify-between">
+                  <p className="text-slate-500 dark:text-slate-400 text-sm">{data.organization}</p>
+                  {data.profileUrl && (
+                    <a
+                      href={data.profileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-200 text-sm font-medium"
+                    >
+                      <span className="mr-1">View Profile</span>
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                </div>
+              </div>
             </div>
-          )}          <div className="flex-1">
-            <h4 className="text-2xl font-bold text-slate-800 dark:text-white">{data.position}</h4>
-            <p className="text-slate-600 dark:text-slate-300 font-medium">{data.department}</p>
-            <div className="flex items-center justify-between">
-              <p className="text-slate-500 dark:text-slate-400 text-sm">{data.organization}</p>
-              {data.profileUrl && (
-                <a
-                  href={data.profileUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-200 text-sm font-medium"
-                >
-                  <span className="mr-1">View Profile</span>
-                  <ExternalLink size={14} />
-                </a>
-              )}
+            
+            <div className="flex items-center mb-4">
+              <Calendar size={16} className="mr-2 text-blue-600 dark:text-blue-400" />
+              <span className="text-sm font-medium text-blue-600 dark:text-blue-400">{data.year}</span>
             </div>
-          </div>
-        </div>
-        
-        <div className="flex items-center mb-4">
-          <Calendar size={16} className="mr-2 text-blue-600 dark:text-blue-400" />
-          <span className="text-sm font-medium text-blue-600 dark:text-blue-400">{data.year}</span>
-        </div>
 
-        <p className="text-slate-600 dark:text-slate-400 leading-relaxed" dangerouslySetInnerHTML={{__html: data.description}}></p>
+            <p className="text-slate-600 dark:text-slate-400 leading-relaxed" dangerouslySetInnerHTML={{__html: data.description}}></p>
+          </div>
+
+          {data.bannerImage && (
+            <div className="shrink-0 flex justify-center md:justify-end">
+              <img
+                src={data.bannerImage}
+                alt={`${data.organization} - ${data.position}`}
+                className="w-48 h-48 md:w-52 md:h-52 object-cover rounded-xl shadow-md border border-slate-200 dark:border-slate-700"
+              />
+            </div>
+          )}
+        </div>
 
         {data.socialLinks && data.socialLinks.length > 0 && (
           <div className="flex flex-wrap gap-3 mt-4">

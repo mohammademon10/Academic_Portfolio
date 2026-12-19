@@ -1,5 +1,6 @@
 import { ExperienceData } from '../types/experienceTypes';
 import diu from '../../../../public/img/diu.png';
+import ruetCseFestBanner from '../../../../public/img/ruet_cse_fest_2k27.jpg';
 
 export const experienceData: Record<string, ExperienceData> = {
   educator: {
@@ -104,6 +105,7 @@ export const experienceData: Record<string, ExperienceData> = {
     description: "Selected as an official Campus Ambassador for Pubali Bank PLC. Presents RUET CSE Fest 2k27. Responsible for representing the fest at Daffodil International University, promoting competitions and tech events.",
     theme: "bg-gradient-to-br from-cyan-50 to-sky-50 dark:from-cyan-900/20 dark:to-sky-900/20 border-cyan-200 dark:border-cyan-700",
     iconTheme: "bg-cyan-100 dark:bg-cyan-900 text-cyan-600 dark:text-cyan-400",
+    bannerImage: ruetCseFestBanner,
     Conducted_Courses: [
       "Campus Marketing",
       "Event Marketing",
