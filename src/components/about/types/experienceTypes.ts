@@ -11,6 +11,11 @@ export interface ExperienceData {
   logo?: string;
   profileUrl?: string;
   contentsCovered?: string[];
+  socialLinks?: {
+    label: string;
+    url: string;
+    type: 'youtube' | 'facebook';
+  }[];
 }
 
 export type ExperienceKeys = 'lecturer' | 'Instructor' | 'Instructor_SPL' | 'teachingAssistant';

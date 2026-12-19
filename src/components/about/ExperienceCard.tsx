@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, Award, Users, Building2, ExternalLink } from 'lucide-react';
+import { Calendar, Award, Users, Building2, ExternalLink, Youtube } from 'lucide-react';
 import { ExperienceData } from './types/experienceTypes';
 
 interface ExperienceCardProps {
@@ -57,6 +57,34 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ data, experienceKey }) 
         </div>
 
         <p className="text-slate-600 dark:text-slate-400 leading-relaxed" dangerouslySetInnerHTML={{__html: data.description}}></p>
+
+        {data.socialLinks && data.socialLinks.length > 0 && (
+          <div className="flex flex-wrap gap-3 mt-4">
+            {data.socialLinks.map((social, index) => (
+              <a
+                key={index}
+                href={social.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 border ${
+                  social.type === 'youtube'
+                    ? 'bg-red-50 text-red-700 border-red-200 hover:bg-red-100 dark:bg-red-900/30 dark:text-red-300 dark:border-red-800 dark:hover:bg-red-900/50'
+                    : 'bg-blue-50 text-blue-700 border-blue-200 hover:bg-blue-100 dark:bg-blue-900/30 dark:text-blue-300 dark:border-blue-800 dark:hover:bg-blue-900/50'
+                }`}
+              >
+                {social.type === 'youtube' ? (
+                  <Youtube size={16} />
+                ) : (
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg>
+                )}
+                <span>{social.label}</span>
+                <ExternalLink size={13} />
+              </a>
+            ))}
+          </div>
+        )}
       </div>
 
       <div className="grid md:grid-cols-2 gap-6">

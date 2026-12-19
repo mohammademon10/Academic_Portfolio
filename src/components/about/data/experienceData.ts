@@ -23,6 +23,18 @@ export const experienceData: Record<string, ExperienceData> = {
       "Provide structured lessons in Physics, Math, Chemistry, Biology, English, ICT, and Programming",
       "Create and publish educational content on YouTube",
       "Provide Online Tutoring and HSC Tutoring"
+    ],
+    socialLinks: [
+      {
+        label: "YouTube",
+        url: "https://www.youtube.com/@md.emon.hossain.official",
+        type: "youtube"
+      },
+      {
+        label: "Facebook",
+        url: "https://www.facebook.com/profile.php?id=61595471822756",
+        type: "facebook"
+      }
     ]
   },
   diuCPC: {
