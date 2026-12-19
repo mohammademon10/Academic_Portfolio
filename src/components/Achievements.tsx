@@ -132,6 +132,15 @@ const Achievements = () => {
       link: "https://drive.google.com/file/d/19cV7svmRVWpCDIkSPHSF_Bvst5PYe1BB/view?usp=drivesdk"
     },
     {
+      title: "Academic Excellence Award (Meritorious Student Reception)",
+      organization: "Noakhali Zilla School Ex-Students Forum",
+      year: "January 2024",
+      description: "Awarded the Certificate of Appreciation and Crest of Honor by the Noakhali Zilla School Ex-Students Forum in recognition of achieving outstanding academic results (GPA 5.00) in the Secondary School Certificate (SSC) Examination 2020.",
+      type: "award",
+      icon: <Award size={24} className="text-amber-600 dark:text-amber-400" />,
+      link: "https://drive.google.com/file/d/1c4Qw9Fc5F2aEITHRDR2qCOS_ogl6m69n/view?usp=drivesdk"
+    },
+    {
       title: "9th Bangladesh Physics Olympiad — Participant",
       organization: "Bangladesh Physics Olympiad Committee",
       year: "2019",
