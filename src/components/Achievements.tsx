@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Trophy, Award, Medal, Star, Target, Zap, ExternalLink } from 'lucide-react';
 import nzsCrest from '../../public/img/nzs_crest_2024.jpg';
+import diuWaiver from '../../public/img/diu_waiver_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -171,6 +172,7 @@ const Achievements = () => {
       category: "Scholarships & Honors",
       highlight: "45% Waiver",
       icon: <Award size={24} className="text-red-600 dark:text-red-400" />,
+      image: diuWaiver,
       link: "https://drive.google.com/file/d/1ktjDXoSK68OQtz0Gf4pvUnrnXAqUanCy/view?usp=drivesdk"
     },
     {
