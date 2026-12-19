@@ -14,12 +14,14 @@ const AboutExperience = () => {
         </div>
         <h3 className="text-3xl font-bold text-slate-800 dark:text-white">Professional Experience</h3>
       </div>
-          <Tabs defaultValue="emonScienceLab" className="w-full">
-        <TabsList className="grid w-full grid-cols-2 lg:grid-cols-4 gap-2 mb-8 h-auto">
-           <TabsTrigger value="emonScienceLab" className="text-xs sm:text-sm px-2 py-3">Founder & Educator - Offline / Online</TabsTrigger>
+          <Tabs defaultValue="educator" className="w-full">
+        <TabsList className="grid w-full grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 mb-8 h-auto">
+           <TabsTrigger value="educator" className="text-xs sm:text-sm px-2 py-3">Educator - Offline / Online</TabsTrigger>
           <TabsTrigger value="diuCPC" className="text-xs sm:text-sm px-2 py-3">DIU CPC</TabsTrigger>
           <TabsTrigger value="diuResearchLab" className="text-xs sm:text-sm px-2 py-3">DIU Embedded System Research Lab</TabsTrigger>
           <TabsTrigger value="kishorAlo" className="text-xs sm:text-sm px-2 py-3">Kishor Alo</TabsTrigger>
+          <TabsTrigger value="ruetCseFest" className="text-xs sm:text-sm px-2 py-3">RUET CSE Fest 2K27</TabsTrigger>
+          <TabsTrigger value="imuna" className="text-xs sm:text-sm px-2 py-3">IMUNA</TabsTrigger>
         </TabsList>
         
         {Object.entries(experienceData).map(([key, data]) => (

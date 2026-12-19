@@ -49,7 +49,7 @@ const Research = () => {
     },
     {
       title: "Educational Technology (EdTech)",
-      description: "Interested in leveraging technology to enhance learning experiences at scale. Researching adaptive learning systems, AI-powered tutoring platforms, and data-driven approaches to improve academic outcomes — inspired by hands-on work at EMON SCIENCELAB.",
+      description: "Interested in leveraging technology to enhance learning experiences at scale. Researching adaptive learning systems, AI-powered tutoring platforms, and data-driven approaches to improve academic outcomes — inspired by hands-on teaching experience.",
       type: "Application",
       tags: ["EdTech", "Adaptive Learning", "AI Tutoring", "Learning Analytics"]
     },

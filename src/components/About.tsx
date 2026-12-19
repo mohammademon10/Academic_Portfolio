@@ -24,7 +24,7 @@ const About = () => {
             </p>
 
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
-              As the Founder & Educator of EMON SCIENCELAB, simplifying complex subjects like Physics, Mathematics, ICT, and Programming for HSC students through both offline and online platforms, while also creating educational content on YouTube to make learning more accessible and effective.
+              As an Educator & Content Creator, simplifying complex subjects like Physics, Mathematics, ICT, and Programming for HSC students through both offline and online platforms, while also creating educational content on YouTube to make learning more accessible and effective.
             </p>
 
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed text-justify">

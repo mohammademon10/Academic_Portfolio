@@ -1,7 +1,7 @@
 import React from 'react';
 import { Mail, Linkedin, Github, GraduationCap, FileText, Youtube, ArrowRight } from 'lucide-react';
 
-import profile_pic from '../../public/img/dp.png';
+import profile_pic from '../../public/img/dp.jpg';
 import cv from '../../public/resource/MD_Emon_CV_Update_2026.pdf';
 
 const Hero = () => {
@@ -45,7 +45,7 @@ const Hero = () => {
 
           <p className="text-lg text-slate-600 dark:text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed animate-fade-in" style={{ animationDelay: '0.9s', opacity: 0 }}>
             Passionate about AI, Machine Learning, and Software Development — building real-world solutions
-            and sharing knowledge as the Founder of EMON SCIENCELAB.
+            and sharing knowledge through teaching and educational content.
           </p>
 
           <div className="flex justify-center space-x-6 mb-16 animate-fade-in" style={{ animationDelay: '1.1s', opacity: 0 }}>
@@ -78,10 +78,10 @@ const Hero = () => {
               <GraduationCap size={28} />
             </a>
             <a
-              href="https://www.youtube.com/@EmonScienceLab"
+              href="https://www.youtube.com/@md.emon.hossain.official"
               target="_blank"
               rel="noopener noreferrer"
-              title="YouTube — EMON SCIENCELAB"
+              title="YouTube — Mohammad Emon - ইমন"
               className="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-200"
             >
               <Youtube size={28} />

@@ -2,9 +2,9 @@ import { ExperienceData } from '../types/experienceTypes';
 import diu from '../../../../public/img/diu.png';
 
 export const experienceData: Record<string, ExperienceData> = {
-  emonScienceLab: {
+  educator: {
     position: "Educator (Offline & Online)",
-    organization: "Emon ScienceLab",
+    organization: "Private & Online Tutoring",
     department: "Self-employed · Hybrid",
     year: "Jan 2024 – Present",
     description: "Teach students from school, college, and university levels offline and online. Providing structured lessons in Physics, Math, Chemistry, Biology, English, ICT, and Programming. Creating educational content on YouTube.",
@@ -82,6 +82,44 @@ export const experienceData: Record<string, ExperienceData> = {
       "Served as President, leading and managing a dedicated team of club members",
       "Organized community reading sessions, book reviews, and cultural events",
       "Managed branch operations and fostered youth engagement in literature"
+    ]
+  },
+  ruetCseFest: {
+    position: "Campus Ambassador",
+    organization: "RUET CSE Fest 2K27",
+    department: "Dhaka, Bangladesh · Remote · Part-time",
+    year: "Dec 2026 – Present",
+    description: "Selected as an official Campus Ambassador for Pubali Bank PLC. Presents RUET CSE Fest 2k27. Responsible for representing the fest at Daffodil International University, promoting competitions and tech events.",
+    theme: "bg-gradient-to-br from-cyan-50 to-sky-50 dark:from-cyan-900/20 dark:to-sky-900/20 border-cyan-200 dark:border-cyan-700",
+    iconTheme: "bg-cyan-100 dark:bg-cyan-900 text-cyan-600 dark:text-cyan-400",
+    Conducted_Courses: [
+      "Campus Marketing",
+      "Event Marketing",
+      "Community Outreach"
+    ],
+    responsibilities: [
+      "Represent RUET CSE Fest 2k27 (presented by Pubali Bank PLC.) at Daffodil International University",
+      "Promote national programming, tech competitions, and fest events across campus",
+      "Engage with students and coordinate participant outreach"
+    ]
+  },
+  imuna: {
+    position: "Campus Ambassador & Social Media Marketing Intern",
+    organization: "International Model United Nations Association (IMUNA)",
+    department: "Bangladesh · Remote · Internship",
+    year: "Dec 2026 – Present",
+    description: "Selected for the International Model United Nations (IMUN) Campus Ambassador & Social Media Marketing Internship – Batch OQ. Supporting global conference outreach and digital marketing campaigns.",
+    theme: "bg-gradient-to-br from-teal-50 to-emerald-50 dark:from-teal-900/20 dark:to-emerald-900/20 border-teal-200 dark:border-teal-700",
+    iconTheme: "bg-teal-100 dark:bg-teal-900 text-teal-600 dark:text-teal-400",
+    Conducted_Courses: [
+      "Social Media Marketing",
+      "Campus Ambassadorship",
+      "Digital Outreach"
+    ],
+    responsibilities: [
+      "Represent International Model United Nations (IMUN) as a Campus Ambassador (Batch OQ)",
+      "Execute social media marketing campaigns to boost student participation",
+      "Promote international MUN conferences and global youth engagement"
     ]
   }
 };

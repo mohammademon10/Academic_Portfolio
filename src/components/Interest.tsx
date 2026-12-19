@@ -39,7 +39,7 @@ const Interest = () => {
     },
     {
       title: "Content Creation & Teaching",
-      description: "Creating and publishing educational content on YouTube covering HSC subjects and programming tutorials through EMON SCIENCELAB — turning complex concepts into clear, engaging lessons.",
+      description: "Creating and publishing educational content on YouTube covering HSC subjects and programming tutorials — turning complex concepts into clear, engaging lessons.",
       icon: <Youtube size={24} className="text-red-600 dark:text-red-400" />,
     },
     {

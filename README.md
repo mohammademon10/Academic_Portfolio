@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-md--emon--hossain-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-emon-hossain-22774b1a6/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-emonemran677-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/emonemran677)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=google-scholar)](https://scholar.google.com/citations?hl=en&user=B3CjR0sAAAAJ)
-[![YouTube](https://img.shields.io/badge/YouTube-EMON_SCIENCELAB-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@EmonScienceLab)
+[![YouTube](https://img.shields.io/badge/YouTube-Mohammad_Emon-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@md.emon.hossain.official)
 [![Email](https://img.shields.io/badge/Email-emonemran677@gmail.com-EA4335?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=emonemran677@gmail.com)
 
 </div>
@@ -20,7 +20,7 @@
 
 I am **Md. Emon Hossain**, a CSE undergraduate at **Daffodil International University (DIU)**, passionate about Artificial Intelligence, Machine Learning, Software Development, and Research.
 
-As the **Founder & Educator of EMON SCIENCELAB**, I bridge complex concepts and accessible learning — teaching Physics, Mathematics, ICT, and Programming to school and college students both online and offline, and publishing educational content on YouTube.
+As an **Educator & Content Creator**, I bridge complex concepts and accessible learning — teaching Physics, Mathematics, ICT, and Programming to school and college students both online and offline, and publishing educational content on YouTube.
 
 I am also an active **General Member of the DIU Embedded System Research Lab**, engaging in AI/ML and embedded systems research.
 
@@ -58,7 +58,7 @@ I am also an active **General Member of the DIU Embedded System Research Lab**, 
 |---|---|
 | 🏠 **Hero** | Name, title, bio, and all social links |
 | 👤 **About** | Background, highlights, education history |
-| 💼 **Experience** | EMON SCIENCELAB · DIU Research Lab · Science Club DCC |
+| 💼 **Experience** | Educator (Offline & Online) · DIU CPC · DIU Research Lab · Kishor Alo |
 | 🔬 **Research Interests** | AI/ML, NLP, Deep Learning, BCI, EdTech, IoT |
 | 🚀 **Projects** | 8 real projects with GitHub, report & live demo links |
 | 🛠️ **Skills** | 4 skill categories, 15+ technologies |

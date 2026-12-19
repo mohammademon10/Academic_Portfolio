@@ -17,7 +17,7 @@ const AboutHighlights = () => {
     {
       icon: Users,
       title: "Educator & Mentor",
-      description: "Founder of EMON SCIENCELAB — teaching Physics, Math, ICT, and Programming to hundreds of students online and offline since 2022."
+      description: "Teaching Physics, Math, ICT, and Programming to hundreds of students online and offline since 2022, and sharing educational content on YouTube."
     },
     {
       icon: Award,

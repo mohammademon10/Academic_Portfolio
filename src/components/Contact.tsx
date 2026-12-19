@@ -44,7 +44,7 @@ const Contact = () => {
     {
       icon: Youtube,
       label: "YouTube",
-      href: "https://www.youtube.com/@EmonScienceLab"
+      href: "https://www.youtube.com/@md.emon.hossain.official"
     }
   ];
 
