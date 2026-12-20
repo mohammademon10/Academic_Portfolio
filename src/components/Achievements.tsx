@@ -9,6 +9,7 @@ import datathonCert from '../../public/img/ai_dev_fest_datathon_2026.jpg';
 import sustainableProjectCert from '../../public/img/sustainable_project_2026.jpg';
 import stockMarketCert from '../../public/img/stock_market_training_2026.jpg';
 import promptBattleCert from '../../public/img/prompt_battle_2025.jpg';
+import unlockAlgorithmCert from '../../public/img/unlock_the_algorithm_2025.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -142,6 +143,7 @@ const Achievements = () => {
       category: "Programming & Olympiads",
       highlight: "Rank 61",
       icon: <Trophy size={24} className="text-yellow-600 dark:text-yellow-400" />,
+      image: unlockAlgorithmCert,
       link: "https://drive.google.com/open?id=14j3OM8y239AVj1byUdhffy1XVBbxmRTD"
     },
     {
