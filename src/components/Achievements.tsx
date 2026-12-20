@@ -7,6 +7,7 @@ import ieeePesDayCert from '../../public/img/ieee_pes_day_2026.jpg';
 import vibeCodingCert from '../../public/img/ai_dev_fest_vibe_coding_2026.jpg';
 import datathonCert from '../../public/img/ai_dev_fest_datathon_2026.jpg';
 import sustainableProjectCert from '../../public/img/sustainable_project_2026.jpg';
+import stockMarketCert from '../../public/img/stock_market_training_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -107,6 +108,7 @@ const Achievements = () => {
       type: "certification",
       category: "Certifications",
       icon: <Zap size={24} className="text-pink-600 dark:text-pink-400" />,
+      image: stockMarketCert,
       link: "https://drive.google.com/open?id=1SAvlKKd2pRSpBg66dBfXrJ_S-3-p1qLv"
     },
     {
