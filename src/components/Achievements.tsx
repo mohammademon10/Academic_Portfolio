@@ -16,6 +16,7 @@ import takeOffCert from '../../public/img/take_off_spring_2024.jpg';
 import googlingContestCert from '../../public/img/googling_contest_2024.jpg';
 import physicsOlympiadCert from '../../public/img/physics_olympiad_2019.jpg';
 import ictQuizCert from '../../public/img/ict_quiz_2017.jpg';
+import snBoseCert from '../../public/img/sn_bose_science_fest_2025.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -138,6 +139,7 @@ const Achievements = () => {
       type: "recognition",
       category: "Programming & Olympiads",
       icon: <Target size={24} className="text-orange-600 dark:text-orange-400" />,
+      image: snBoseCert,
       link: "https://drive.google.com/open?id=1D_Kpw15d2ULIty25BAXKI3fLLLqHxXT1"
     },
     {
