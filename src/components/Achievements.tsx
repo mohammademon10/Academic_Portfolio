@@ -14,6 +14,7 @@ import aiInnovationCert from '../../public/img/ai_for_innovation_2025.jpg';
 import diuScienceOlympiadCert from '../../public/img/diu_science_olympiad_2024.jpg';
 import takeOffCert from '../../public/img/take_off_spring_2024.jpg';
 import googlingContestCert from '../../public/img/googling_contest_2024.jpg';
+import physicsOlympiadCert from '../../public/img/physics_olympiad_2019.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -228,6 +229,7 @@ const Achievements = () => {
       type: "competition",
       category: "Programming & Olympiads",
       icon: <Trophy size={24} className="text-amber-600 dark:text-amber-400" />,
+      image: physicsOlympiadCert,
       link: "https://drive.google.com/open?id=1yCMWfTt4YO2d38gVfsUUUdsTxFbZv-Wi"
     },
     {
