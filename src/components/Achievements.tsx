@@ -5,6 +5,7 @@ import diuWaiver from '../../public/img/diu_waiver_2026.jpg';
 import nasaSpaceAppsCert from '../../public/img/nasa_space_apps_2026.jpg';
 import ieeePesDayCert from '../../public/img/ieee_pes_day_2026.jpg';
 import vibeCodingCert from '../../public/img/ai_dev_fest_vibe_coding_2026.jpg';
+import datathonCert from '../../public/img/ai_dev_fest_datathon_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -72,6 +73,7 @@ const Achievements = () => {
       category: "AI & Hackathons",
       highlight: "53rd Place",
       icon: <Medal size={24} className="text-violet-600 dark:text-violet-400" />,
+      image: datathonCert,
       link: "https://drive.google.com/file/d/1QOyy6cG-jo5QyIT3YW4iBqY1Sbu6CoKL/view?usp=drivesdk"
     },
     {
