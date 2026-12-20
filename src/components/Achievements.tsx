@@ -15,6 +15,7 @@ import diuScienceOlympiadCert from '../../public/img/diu_science_olympiad_2024.j
 import takeOffCert from '../../public/img/take_off_spring_2024.jpg';
 import googlingContestCert from '../../public/img/googling_contest_2024.jpg';
 import physicsOlympiadCert from '../../public/img/physics_olympiad_2019.jpg';
+import ictQuizCert from '../../public/img/ict_quiz_2017.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -240,6 +241,7 @@ const Achievements = () => {
       type: "competition",
       category: "Programming & Olympiads",
       icon: <Medal size={24} className="text-slate-600 dark:text-slate-400" />,
+      image: ictQuizCert,
       link: "https://drive.google.com/open?id=1LiDutIHygunOjOcMBRA2rT4ekDkgbxGO"
     }
   ];
