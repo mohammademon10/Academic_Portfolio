@@ -6,6 +6,7 @@ import nasaSpaceAppsCert from '../../public/img/nasa_space_apps_2026.jpg';
 import ieeePesDayCert from '../../public/img/ieee_pes_day_2026.jpg';
 import vibeCodingCert from '../../public/img/ai_dev_fest_vibe_coding_2026.jpg';
 import datathonCert from '../../public/img/ai_dev_fest_datathon_2026.jpg';
+import sustainableProjectCert from '../../public/img/sustainable_project_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -84,6 +85,7 @@ const Achievements = () => {
       type: "competition",
       category: "AI & Hackathons",
       icon: <Award size={24} className="text-emerald-600 dark:text-emerald-400" />,
+      image: sustainableProjectCert,
       link: "https://drive.google.com/file/d/1O38QSSkjVxqzUZw2kHWFIRUAvIl6ArPB/view?usp=drivesdk"
     },
     {
