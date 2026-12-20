@@ -13,6 +13,7 @@ import unlockAlgorithmCert from '../../public/img/unlock_the_algorithm_2025.jpg'
 import aiInnovationCert from '../../public/img/ai_for_innovation_2025.jpg';
 import diuScienceOlympiadCert from '../../public/img/diu_science_olympiad_2024.jpg';
 import takeOffCert from '../../public/img/take_off_spring_2024.jpg';
+import googlingContestCert from '../../public/img/googling_contest_2024.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -193,6 +194,7 @@ const Achievements = () => {
       category: "Programming & Olympiads",
       highlight: "Rank 47",
       icon: <Star size={24} className="text-blue-600 dark:text-blue-400" />,
+      image: googlingContestCert,
       link: "https://drive.google.com/open?id=1h1hUhZWxy_irYnlpBc9KopULRj4zPp2W"
     },
     {
