@@ -80,6 +80,16 @@ const Achievements = () => {
       link: "https://drive.google.com/file/d/1O38QSSkjVxqzUZw2kHWFIRUAvIl6ArPB/view?usp=drivesdk"
     },
     {
+      title: "IEEE PES Day 2026 — Abstract Writing Competition",
+      organization: "IEEE Power and Energy Society IIUC Student Branch Chapter",
+      year: "2026",
+      description: "Certificate of Participation for successfully participating in the IEEE PES Day 2026 – Abstract Writing Competition, organized by IEEE Power and Energy Society IIUC Student Branch Chapter (SL. No: PESDAY261119).",
+      type: "competition",
+      category: "Programming & Olympiads",
+      icon: <Award size={24} className="text-emerald-600 dark:text-emerald-400" />,
+      link: "https://drive.google.com/file/d/1MQ_1PIr3JWD4TUC5uJH4GW9G9T5ABtlt/view?usp=drivesdk"
+    },
+    {
       title: "Stock Market Analysis Training",
       organization: "HEAT Project 13375 & Daffodil International University",
       year: "March 2026",
