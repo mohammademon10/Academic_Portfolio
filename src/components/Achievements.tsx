@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Trophy, Award, Medal, Star, Target, Zap, ExternalLink } from 'lucide-react';
 import nzsCrest from '../../public/img/nzs_crest_2024.jpg';
 import diuWaiver from '../../public/img/diu_waiver_2026.jpg';
+import nasaSpaceAppsCert from '../../public/img/nasa_space_apps_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -45,6 +46,7 @@ const Achievements = () => {
       type: "recognition",
       category: "AI & Hackathons",
       icon: <Star size={24} className="text-sky-600 dark:text-sky-400" />,
+      image: nasaSpaceAppsCert,
       link: "https://drive.google.com/file/d/19cV7svmRVWpCDIkSPHSF_Bvst5PYe1BB/view?usp=drivesdk"
     },
     {
