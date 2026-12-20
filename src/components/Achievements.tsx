@@ -11,6 +11,7 @@ import stockMarketCert from '../../public/img/stock_market_training_2026.jpg';
 import promptBattleCert from '../../public/img/prompt_battle_2025.jpg';
 import unlockAlgorithmCert from '../../public/img/unlock_the_algorithm_2025.jpg';
 import aiInnovationCert from '../../public/img/ai_for_innovation_2025.jpg';
+import diuScienceOlympiadCert from '../../public/img/diu_science_olympiad_2024.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -167,6 +168,7 @@ const Achievements = () => {
       category: "Programming & Olympiads",
       highlight: "Finalist",
       icon: <Award size={24} className="text-green-600 dark:text-green-400" />,
+      image: diuScienceOlympiadCert,
       link: "https://drive.google.com/open?id=198RZJiqiZsApZf1emcXCzkdMij4WXnv1"
     },
     {
