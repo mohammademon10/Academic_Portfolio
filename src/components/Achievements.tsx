@@ -4,6 +4,7 @@ import nzsCrest from '../../public/img/nzs_crest_2024.jpg';
 import diuWaiver from '../../public/img/diu_waiver_2026.jpg';
 import nasaSpaceAppsCert from '../../public/img/nasa_space_apps_2026.jpg';
 import ieeePesDayCert from '../../public/img/ieee_pes_day_2026.jpg';
+import vibeCodingCert from '../../public/img/ai_dev_fest_vibe_coding_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -59,6 +60,7 @@ const Achievements = () => {
       category: "AI & Hackathons",
       highlight: "6th Place",
       icon: <Trophy size={24} className="text-cyan-600 dark:text-cyan-400" />,
+      image: vibeCodingCert,
       link: "https://drive.google.com/file/d/1jQ9-P9k7BpvzALSaSlVLLIp4HVSgAoyJ/view?usp=drivesdk"
     },
     {
