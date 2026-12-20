@@ -10,6 +10,7 @@ import sustainableProjectCert from '../../public/img/sustainable_project_2026.jp
 import stockMarketCert from '../../public/img/stock_market_training_2026.jpg';
 import promptBattleCert from '../../public/img/prompt_battle_2025.jpg';
 import unlockAlgorithmCert from '../../public/img/unlock_the_algorithm_2025.jpg';
+import aiInnovationCert from '../../public/img/ai_for_innovation_2025.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -154,6 +155,7 @@ const Achievements = () => {
       type: "certification",
       category: "Certifications",
       icon: <Award size={24} className="text-teal-600 dark:text-teal-400" />,
+      image: aiInnovationCert,
       link: "https://drive.google.com/open?id=1Afdri4GD8MV9T_gpMVD25mkemuQn_IqB"
     },
     {
