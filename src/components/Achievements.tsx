@@ -3,6 +3,7 @@ import { Trophy, Award, Medal, Star, Target, Zap, ExternalLink } from 'lucide-re
 import nzsCrest from '../../public/img/nzs_crest_2024.jpg';
 import diuWaiver from '../../public/img/diu_waiver_2026.jpg';
 import nasaSpaceAppsCert from '../../public/img/nasa_space_apps_2026.jpg';
+import ieeePesDayCert from '../../public/img/ieee_pes_day_2026.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -89,6 +90,7 @@ const Achievements = () => {
       type: "competition",
       category: "Programming & Olympiads",
       icon: <Award size={24} className="text-emerald-600 dark:text-emerald-400" />,
+      image: ieeePesDayCert,
       link: "https://drive.google.com/file/d/1MQ_1PIr3JWD4TUC5uJH4GW9G9T5ABtlt/view?usp=drivesdk"
     },
     {
