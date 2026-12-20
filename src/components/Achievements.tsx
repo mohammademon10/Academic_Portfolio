@@ -8,6 +8,7 @@ import vibeCodingCert from '../../public/img/ai_dev_fest_vibe_coding_2026.jpg';
 import datathonCert from '../../public/img/ai_dev_fest_datathon_2026.jpg';
 import sustainableProjectCert from '../../public/img/sustainable_project_2026.jpg';
 import stockMarketCert from '../../public/img/stock_market_training_2026.jpg';
+import promptBattleCert from '../../public/img/prompt_battle_2025.jpg';
 
 type AchievementCategory =
   | 'All'
@@ -119,6 +120,7 @@ const Achievements = () => {
       type: "competition",
       category: "AI & Hackathons",
       icon: <Zap size={24} className="text-indigo-600 dark:text-indigo-400" />,
+      image: promptBattleCert,
       link: "https://drive.google.com/open?id=13EpKRkmyQHB0KMDpxlb3ASWJ-4ddi8q0"
     },
     {
