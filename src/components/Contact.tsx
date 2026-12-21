@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Github, Linkedin, Youtube, Send, CheckCircle2, AlertCircle, Loader2, MessageSquare } from 'lucide-react';
+import { Mail, Phone, MapPin, Github, Linkedin, Youtube, Send, CheckCircle2, AlertCircle, Loader2, MessageSquare, User, AtSign } from 'lucide-react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -144,76 +144,105 @@ const Contact = () => {
           </div>
 
           {/* Message & Collaboration Form */}
-          <div className="bg-slate-50 dark:bg-slate-800 p-8 rounded-xl border border-slate-100 dark:border-slate-700 mb-12 shadow-sm">
-            <div className="flex items-center justify-center gap-3 mb-2">
-              <div className="w-10 h-10 bg-blue-100 dark:bg-blue-900/40 rounded-lg flex items-center justify-center">
-                <MessageSquare size={20} className="text-blue-600 dark:text-blue-400" />
+          <div className="relative overflow-hidden bg-gradient-to-br from-white via-slate-50 to-blue-50/60 dark:from-slate-800 dark:via-slate-800 dark:to-slate-900 p-8 md:p-10 rounded-2xl border border-slate-200/80 dark:border-slate-700 mb-12 shadow-lg">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 via-indigo-500 to-cyan-500" />
+
+            <div className="text-center mb-8">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-900/30 border border-blue-200/70 dark:border-blue-800 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-4">
+                <MessageSquare size={14} />
+                <span>Direct Inbox</span>
               </div>
-              <h3 className="text-2xl font-bold text-slate-800 dark:text-white">
+              <h3 className="text-2xl md:text-3xl font-bold text-slate-800 dark:text-white mb-2">
                 Message &amp; Collaboration
               </h3>
+              <p className="text-sm md:text-base text-slate-600 dark:text-slate-300 max-w-xl mx-auto">
+                Have a research idea, project collaboration, or question? Send a message directly to{' '}
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=hossain2305101818@diu.edu.bd"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                >
+                  hossain2305101818@diu.edu.bd
+                </a>
+                .
+              </p>
             </div>
-            <p className="text-sm text-slate-600 dark:text-slate-300 text-center mb-6 max-w-xl mx-auto">
-              Have a research idea, project collaboration, or question? Send a message directly to{' '}
-              <span className="font-medium text-blue-600 dark:text-blue-400">hossain2305101818@diu.edu.bd</span>.
-            </p>
 
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="contact-name" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                  <label htmlFor="contact-name" className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                     Your Name
                   </label>
-                  <input
-                    id="contact-name"
-                    name="name"
-                    type="text"
-                    required
-                    value={formData.name}
-                    onChange={handleChange}
-                    placeholder="e.g. Md. Rahim"
-                    className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors"
-                  />
+                  <div className="relative">
+                    <User size={17} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      required
+                      value={formData.name}
+                      onChange={handleChange}
+                      placeholder="e.g. Md. Rahim"
+                      className="w-full pl-10 pr-4 py-3 rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-4 focus:ring-blue-500/15 focus:border-blue-500 transition-all shadow-sm"
+                    />
+                  </div>
                 </div>
                 <div>
-                  <label htmlFor="contact-email" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                  <label htmlFor="contact-email" className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                     Your Email
                   </label>
-                  <input
-                    id="contact-email"
-                    name="email"
-                    type="email"
-                    required
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder="you@example.com"
-                    className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors"
-                  />
+                  <div className="relative">
+                    <AtSign size={17} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
+                    <input
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      required
+                      value={formData.email}
+                      onChange={handleChange}
+                      placeholder="you@example.com"
+                      className="w-full pl-10 pr-4 py-3 rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-4 focus:ring-blue-500/15 focus:border-blue-500 transition-all shadow-sm"
+                    />
+                  </div>
                 </div>
               </div>
 
               <div>
-                <label htmlFor="contact-topic" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                <span className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2.5">
                   Collaboration / Subject
-                </label>
-                <select
-                  id="contact-topic"
-                  name="topic"
-                  value={formData.topic}
-                  onChange={handleChange}
-                  className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors"
-                >
-                  <option value="Research Collaboration">Research Collaboration</option>
-                  <option value="AI / ML Project">AI / ML Project</option>
-                  <option value="Software Development">Software Development</option>
-                  <option value="Hackathon / Competition Team">Hackathon / Competition Team</option>
-                  <option value="Speaking / Teaching">Speaking / Teaching</option>
-                  <option value="General Inquiry">General Inquiry</option>
-                </select>
+                </span>
+                <div className="flex flex-wrap gap-2.5">
+                  {[
+                    'Research Collaboration',
+                    'AI / ML Project',
+                    'Software Development',
+                    'Hackathon / Competition Team',
+                    'Speaking / Teaching',
+                    'General Inquiry'
+                  ].map((topic) => {
+                    const isActive = formData.topic === topic;
+                    return (
+                      <button
+                        key={topic}
+                        type="button"
+                        onClick={() => setFormData((prev) => ({ ...prev, topic }))}
+                        className={`px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 cursor-pointer ${
+                          isActive
+                            ? 'bg-blue-600 text-white shadow-md shadow-blue-500/25 border border-blue-600'
+                            : 'bg-white dark:bg-slate-900/80 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400'
+                        }`}
+                      >
+                        {topic}
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
 
               <div>
-                <label htmlFor="contact-message" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                <label htmlFor="contact-message" className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                   Message
                 </label>
                 <textarea
@@ -224,29 +253,29 @@ const Contact = () => {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="Write your message or collaboration details here..."
-                  className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors resize-y"
+                  className="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-4 focus:ring-blue-500/15 focus:border-blue-500 transition-all shadow-sm resize-y"
                 />
               </div>
 
               {status === 'success' && (
-                <div className="flex items-center gap-2.5 p-3.5 rounded-lg bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 text-green-700 dark:text-green-300 text-sm">
+                <div className="flex items-center gap-2.5 p-4 rounded-xl bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 text-green-700 dark:text-green-300 text-sm font-medium">
                   <CheckCircle2 size={18} className="shrink-0" />
                   <span>Message sent successfully! Thank you for reaching out — I will get back to you soon.</span>
                 </div>
               )}
 
               {status === 'error' && (
-                <div className="flex items-center gap-2.5 p-3.5 rounded-lg bg-red-50 dark:bg-red-900/30 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 text-sm">
+                <div className="flex items-center gap-2.5 p-4 rounded-xl bg-red-50 dark:bg-red-900/30 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 text-sm font-medium">
                   <AlertCircle size={18} className="shrink-0" />
                   <span>{errorMessage}</span>
                 </div>
               )}
 
-              <div className="flex justify-center pt-1">
+              <div className="flex justify-center pt-2">
                 <button
                   type="submit"
                   disabled={status === 'submitting'}
-                  className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-500 dark:to-indigo-500 text-white px-8 py-3 rounded-full hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-md hover:shadow-lg font-semibold cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="group inline-flex items-center gap-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-500 dark:to-indigo-500 text-white px-9 py-3.5 rounded-full hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg shadow-blue-600/25 hover:shadow-xl hover:shadow-blue-600/35 font-semibold cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none"
                 >
                   {status === 'submitting' ? (
                     <>
@@ -255,7 +284,7 @@ const Contact = () => {
                     </>
                   ) : (
                     <>
-                      <Send size={18} />
+                      <Send size={18} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
                       <span>Send Message</span>
                     </>
                   )}
