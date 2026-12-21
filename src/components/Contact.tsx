@@ -156,18 +156,21 @@ const Contact = () => {
               <h3 className="text-2xl md:text-3xl font-bold text-slate-800 dark:text-white mb-2">
                 Message &amp; Collaboration
               </h3>
-              <p className="text-sm md:text-base text-slate-600 dark:text-slate-300 max-w-xl mx-auto inline-flex flex-wrap items-center justify-center gap-1.5">
-                <span>Have a research idea, project collaboration, or question? Send a message directly to my inbox</span>
-                <a
-                  href="https://mail.google.com/mail/?view=cm&fs=1&to=hossain2305101818@diu.edu.bd"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="Send Email"
-                  aria-label="Send Email"
-                  className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-500 dark:hover:text-white transition-colors duration-200"
-                >
-                  <Mail size={14} />
-                </a>
+              <p className="text-sm md:text-base text-slate-600 dark:text-slate-300 max-w-xl mx-auto leading-relaxed">
+                Have a research idea, project collaboration, or question? Send a message directly{' '}
+                <span className="inline-flex items-center gap-1.5 whitespace-nowrap align-middle">
+                  <span>to my inbox</span>
+                  <a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=hossain2305101818@diu.edu.bd"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Send Email"
+                    aria-label="Send Email"
+                    className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-500 dark:hover:text-white transition-colors duration-200"
+                  >
+                    <Mail size={13} />
+                  </a>
+                </span>
               </p>
             </div>
 
