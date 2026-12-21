@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Github, Linkedin, Youtube, Send, CheckCircle2, AlertCircle, Loader2, MessageSquare, User, AtSign } from 'lucide-react';
+import { Mail, Phone, MapPin, Github, Linkedin, Youtube, Send, CheckCircle2, AlertCircle, Loader2, MessageSquare, User, AtSign, X } from 'lucide-react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -263,9 +263,26 @@ const Contact = () => {
               </div>
 
               {status === 'success' && (
-                <div className="flex items-center gap-2.5 p-4 rounded-xl bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 text-green-700 dark:text-green-300 text-sm font-medium">
-                  <CheckCircle2 size={18} className="shrink-0" />
-                  <span>Message sent successfully! Thank you for reaching out — I will get back to you soon.</span>
+                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-gradient-to-r from-emerald-50 to-green-50 dark:from-emerald-950/50 dark:to-green-950/40 border border-emerald-200 dark:border-emerald-800/80 shadow-sm animate-fade-in">
+                  <div className="w-9 h-9 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <CheckCircle2 size={20} />
+                  </div>
+                  <div className="flex-1 text-left">
+                    <h4 className="text-sm font-bold text-emerald-800 dark:text-emerald-200">
+                      Message Delivered Successfully!
+                    </h4>
+                    <p className="text-xs sm:text-sm text-emerald-700 dark:text-emerald-300/90 mt-0.5 leading-relaxed">
+                      Thank you for reaching out. Your message has been received and I&apos;ll get back to you shortly.
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setStatus('idle')}
+                    aria-label="Dismiss message"
+                    className="text-emerald-500 hover:text-emerald-700 dark:text-emerald-400 dark:hover:text-emerald-200 p-1 rounded-lg transition-colors cursor-pointer"
+                  >
+                    <X size={16} />
+                  </button>
                 </div>
               )}
 
