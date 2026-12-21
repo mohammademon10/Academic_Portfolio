@@ -36,6 +36,7 @@ const Contact = () => {
           topic: formData.topic,
           message: formData.message,
           _subject: `Portfolio Message (${formData.topic}) from ${formData.name}`,
+          _captcha: 'false',
           _template: 'table'
         })
       });
