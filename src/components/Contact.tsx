@@ -1,8 +1,63 @@
 
-import React from 'react';
-import { Mail, Phone, MapPin, Github, Linkedin, Youtube } from 'lucide-react';
+import React, { useState } from 'react';
+import { Mail, Phone, MapPin, Github, Linkedin, Youtube, Send, CheckCircle2, AlertCircle, Loader2, MessageSquare } from 'lucide-react';
 
 const Contact = () => {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    topic: 'Research Collaboration',
+    message: ''
+  });
+  const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
+  const [errorMessage, setErrorMessage] = useState('');
+
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setStatus('submitting');
+    setErrorMessage('');
+
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/hossain2305101818@diu.edu.bd', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          topic: formData.topic,
+          message: formData.message,
+          _subject: `Portfolio Message (${formData.topic}) from ${formData.name}`,
+          _template: 'table'
+        })
+      });
+
+      const data = await response.json();
+      if (response.ok && (data.success === 'true' || data.success === true)) {
+        setStatus('success');
+        setFormData({
+          name: '',
+          email: '',
+          topic: 'Research Collaboration',
+          message: ''
+        });
+      } else {
+        setStatus('error');
+        setErrorMessage(data.message || 'Could not send message. Please try again or email directly.');
+      }
+    } catch {
+      setStatus('error');
+      setErrorMessage('Network error while sending. Please try again or email hossain2305101818@diu.edu.bd directly.');
+    }
+  };
   const contactInfo = [
     {
       icon: Mail,
@@ -86,6 +141,127 @@ const Contact = () => {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Message & Collaboration Form */}
+          <div className="bg-slate-50 dark:bg-slate-800 p-8 rounded-xl border border-slate-100 dark:border-slate-700 mb-12 shadow-sm">
+            <div className="flex items-center justify-center gap-3 mb-2">
+              <div className="w-10 h-10 bg-blue-100 dark:bg-blue-900/40 rounded-lg flex items-center justify-center">
+                <MessageSquare size={20} className="text-blue-600 dark:text-blue-400" />
+              </div>
+              <h3 className="text-2xl font-bold text-slate-800 dark:text-white">
+                Message &amp; Collaboration
+              </h3>
+            </div>
+            <p className="text-sm text-slate-600 dark:text-slate-300 text-center mb-6 max-w-xl mx-auto">
+              Have a research idea, project collaboration, or question? Send a message directly to{' '}
+              <span className="font-medium text-blue-600 dark:text-blue-400">hossain2305101818@diu.edu.bd</span>.
+            </p>
+
+            <form onSubmit={handleSubmit} className="space-y-5">
+              <div className="grid md:grid-cols-2 gap-5">
+                <div>
+                  <label htmlFor="contact-name" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                    Your Name
+                  </label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    required
+                    value={formData.name}
+                    onChange={handleChange}
+                    placeholder="e.g. Md. Rahim"
+                    className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="contact-email" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                    Your Email
+                  </label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    required
+                    value={formData.email}
+                    onChange={handleChange}
+                    placeholder="you@example.com"
+                    className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label htmlFor="contact-topic" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                  Collaboration / Subject
+                </label>
+                <select
+                  id="contact-topic"
+                  name="topic"
+                  value={formData.topic}
+                  onChange={handleChange}
+                  className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors"
+                >
+                  <option value="Research Collaboration">Research Collaboration</option>
+                  <option value="AI / ML Project">AI / ML Project</option>
+                  <option value="Software Development">Software Development</option>
+                  <option value="Hackathon / Competition Team">Hackathon / Competition Team</option>
+                  <option value="Speaking / Teaching">Speaking / Teaching</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div>
+                <label htmlFor="contact-message" className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+                  Message
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows={4}
+                  required
+                  value={formData.message}
+                  onChange={handleChange}
+                  placeholder="Write your message or collaboration details here..."
+                  className="w-full px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors resize-y"
+                />
+              </div>
+
+              {status === 'success' && (
+                <div className="flex items-center gap-2.5 p-3.5 rounded-lg bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 text-green-700 dark:text-green-300 text-sm">
+                  <CheckCircle2 size={18} className="shrink-0" />
+                  <span>Message sent successfully! Thank you for reaching out — I will get back to you soon.</span>
+                </div>
+              )}
+
+              {status === 'error' && (
+                <div className="flex items-center gap-2.5 p-3.5 rounded-lg bg-red-50 dark:bg-red-900/30 border border-red-200 dark:border-red-800 text-red-700 dark:text-red-300 text-sm">
+                  <AlertCircle size={18} className="shrink-0" />
+                  <span>{errorMessage}</span>
+                </div>
+              )}
+
+              <div className="flex justify-center pt-1">
+                <button
+                  type="submit"
+                  disabled={status === 'submitting'}
+                  className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-500 dark:to-indigo-500 text-white px-8 py-3 rounded-full hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-md hover:shadow-lg font-semibold cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                >
+                  {status === 'submitting' ? (
+                    <>
+                      <Loader2 size={18} className="animate-spin" />
+                      <span>Sending...</span>
+                    </>
+                  ) : (
+                    <>
+                      <Send size={18} />
+                      <span>Send Message</span>
+                    </>
+                  )}
+                </button>
+              </div>
+            </form>
           </div>
 
           {/* Social Links */}
